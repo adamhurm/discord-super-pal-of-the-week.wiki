@@ -1,6 +1,7 @@
-Welcome to the Super Pal of the Week wiki!
+Follow [Discord - Setup and Configuration](Discord-‐-Setup-and-Configuration) guide first.
 
-To get started, please follow the guidance for your chosen deployment method:
+
+Then, follow the guidance for your chosen deployment method:
 
 - [Run locally](https://github.com/adamhurm/discord-super-pal-of-the-week/wiki/Running-locally)
 
