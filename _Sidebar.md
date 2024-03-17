@@ -1,4 +1,5 @@
-Follow [Discord - Setup and Configuration](Discord-‐-Setup-and-Configuration) guide first.
+Follow this guide first:
+- [Discord - Setup and Configuration](Discord-‐-Setup-and-Configuration)
 
 
 Then, follow the guidance for your chosen deployment method:
